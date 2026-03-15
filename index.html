@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Kamil & Ros</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+
+body{
+font-family: Arial;
+text-align:center;
+background:#fdf6f0;
+margin:0;
+}
+
+.cover{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+background:#f3e5e5;
+}
+
+.section{
+padding:60px 20px;
+}
+
+button{
+padding:12px 20px;
+font-size:16px;
+background:black;
+color:white;
+border:none;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="cover">
+<h1>Kamil & Ros</h1>
+<p>Soft Launching Forever</p>
+<button onclick="document.getElementById('details').scrollIntoView()">Open Invitation</button>
+</div>
+
+<div class="section" id="details">
+<h2>Event Details</h2>
+<p>Date: 28 December 2026</p>
+<p>Time: 7:00 PM</p>
+<p>Venue: Grand Ballroom Kuala Lumpur</p>
+</div>
+
+<div class="section">
+<h2>Location</h2>
+<a href="https://maps.google.com">Open Google Maps</a>
+</div>
+
+<div class="section">
+<h2>RSVP</h2>
+
+<form>
+<input placeholder="Your Name"><br><br>
+<select>
+<option>Attending</option>
+<option>Not Attending</option>
+</select><br><br>
+<button>Submit</button>
+</form>
+
+</div>
+
+</body>
+</html>
